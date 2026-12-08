@@ -26,7 +26,7 @@ mongoose.connect(process.env.MONGO_URI)
 const Student = require('./models/student');
 
 app.get('/', (req, res) => {
-    res.send("School System Backend is Running!");
+    res.sendFile(__dirname + '/index.html');
 });
 
 // ټول Students راوړل
